@@ -13,6 +13,8 @@
 - `assets/app.js`: Lógica interactiva del menú móvil, animaciones `.rv`, quiz de diagnóstico y formulario de contacto / WhatsApp.
 - `assets/logo.png` & `assets/favicon.png`: Identidad gráfica oficial.
 - `api/` & `vercel.json`: Configuración de funciones serverless y rutas en Vercel.
+  - GitHub Release v1.0 (promo.mp4): Video institucional en bucle integrado en la portada de index.html.
+
 
 ## Enlaces del Ecosistema TechRep SRL
 - **Portal Principal:** `https://techrep-web.vercel.app/`
